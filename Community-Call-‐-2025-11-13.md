@@ -1,8 +1,8 @@
-# Agenda
+**Agenda**
 - Walk through, how to use [GitVote](https://github.com/cncf/gitvote)
 
-# Minutes
+**Minutes**
 
-# Actions
+**Actions**
 
-# Recording link/ Reference Resources
+**Recording link/ Reference Resources**
