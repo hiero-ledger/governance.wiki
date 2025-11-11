@@ -1,11 +1,15 @@
-# Agenda
+# Nov 25 2025
+
+# Nov 11 2025
+
+## Agenda
 - Case Study opportunity for Hiero
   - [Examples](https://www.lfdecentralizedtrust.org/case-studies)
 - Hiero digital identity working group OpenWallet session promotion
   - Newsletter to promote events like this
   - Video recording for hosting training videos (LFDT YT channel in the Hiero playlist)
 
-# Minutes
+## Minutes
 
 - Marketing team to meet with Tomaz to talk more about case studies
 - Event promotion and community meetings in a recurring way
@@ -20,13 +24,13 @@
     - Could we leverage Meetups to promote the team's work?
   - We need more support on website design. (Reach out to the community)
 
-# Actions
+## Actions
 
 - Add a section about meetings and upcoming events in the beginning of the meeting for Marketing and TSC meetings.
 - We need to start working on the lower hanging fruit items that can be addressed easier.
 - Promotion for this week's community events in Hedera channels (Chase and Keith to start promoting it)
 
-# Recording link/ Reference Resources
+## Recording link/ Reference Resources
 
 - [Meeting Recording](https://zoom.us/rec/share/ot1oZR-peX_hOZkiNtpomh5wyWQ_ENmMPVK93M6yvgCUyqXjwsCtb9jyTSdnzuId._Z6sLGK6HmSul4TN)
 - [AI summary](https://zoom-lfx.platform.linuxfoundation.org/meeting/91725705912-1762876800000/summaries?password=6e9772a3-b7b0-471b-957c-8eba1e0ece20) 
