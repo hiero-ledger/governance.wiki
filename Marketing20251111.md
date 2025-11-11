@@ -1,5 +1,7 @@
 Nov 11 2025
 
+***
+
 **Agenda**
 - Case Study opportunity for Hiero
   - [Examples](https://www.lfdecentralizedtrust.org/case-studies)
