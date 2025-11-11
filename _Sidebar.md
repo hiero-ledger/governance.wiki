@@ -8,6 +8,7 @@
 
 ## Hiero Marketing / Community Engagement Meeting
 - [2025-11-11](Marketing20251111)
+- [2025-11-25](Marketing20251125)
 
 ---
 
