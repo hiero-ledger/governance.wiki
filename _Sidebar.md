@@ -1,7 +1,7 @@
 # 📘 Agendas and Minutes
 
 ## Hiero Community Call
-- [2025-11-13](Community Call ‐ 2025 11 13)
+- [2025-11-13](CommunityCall-2025-11-13)
 - [2025-11-27](2025-11-27)
 
 ---
