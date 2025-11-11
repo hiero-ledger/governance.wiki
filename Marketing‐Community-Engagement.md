@@ -1,5 +1,12 @@
 # Nov 25 2025
 
+## Agenda
+
+## Minutes
+
+## Resources
+
+
 # Nov 11 2025
 
 ## Agenda
@@ -30,7 +37,7 @@
 - We need to start working on the lower hanging fruit items that can be addressed easier.
 - Promotion for this week's community events in Hedera channels (Chase and Keith to start promoting it)
 
-## Recording link/ Reference Resources
+## Resources
 
 - [Meeting Recording](https://zoom.us/rec/share/ot1oZR-peX_hOZkiNtpomh5wyWQ_ENmMPVK93M6yvgCUyqXjwsCtb9jyTSdnzuId._Z6sLGK6HmSul4TN)
 - [AI summary](https://zoom-lfx.platform.linuxfoundation.org/meeting/91725705912-1762876800000/summaries?password=6e9772a3-b7b0-471b-957c-8eba1e0ece20) 
