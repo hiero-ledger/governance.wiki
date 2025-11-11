@@ -1,4 +1,4 @@
-# Nov 11 2025
+Nov 11 2025
 
 **Agenda**
 - Case Study opportunity for Hiero
