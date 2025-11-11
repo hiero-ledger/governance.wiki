@@ -1,0 +1,2 @@
+All Hiero community meetings must follow [Linux Foundation's antitrust policy](https://www.linuxfoundation.org/legal/antitrust-policy)
+and adhere to our [Code of Conduct](https://www.lfdecentralizedtrust.org/code-of-conduct).
