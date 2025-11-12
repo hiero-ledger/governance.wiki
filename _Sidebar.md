@@ -3,6 +3,7 @@
 ## Hiero Community Call
 - [2025-11-13](CommunityCall20251113)
 - [2025-11-27](CommunityCall20251127)
+- [2025-12-04](CommunityCall20251204)
 
 ---
 
