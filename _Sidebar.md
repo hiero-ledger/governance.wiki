@@ -8,6 +8,7 @@
 
 ## Identity Community Call
 - [2025-11-13](Identity20251113)
+- [2025-12-11](Identity20251211)
 ---
 
 ## Maintainers Monthly Meeting
