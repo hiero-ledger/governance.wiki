@@ -2,7 +2,7 @@
 
 This wiki hosts every community meeting agenda, meeting minutes, action items and other resources needed to drive the conversations.
 
-# Open Community Meeting Schedules
+# 🗓️ Open Community Meeting Schedules 🗓️
 
 | Community Meeting    | Meeting occurrence link                                                                                           | Registration link                                                                                                                       |
 | -------------------- |-------------------------------------------------------------------------------------------------------------------| --------------------------------------------------------------------------------------------------------------------------------------- |
@@ -18,3 +18,8 @@ This wiki hosts every community meeting agenda, meeting minutes, action items an
 | Monthly Maintainers  | [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1761750000) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/99574473075?password=deff3fc9-0e80-4877-80de-91499b5480e9&invite=true) |
 | Hiero/Hedera Identity| [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1763049600) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/99097542854?password=3ee2d9c9-32de-4758-8a23-417c751bd7ab&invite=true) |
 | Hiero Mirror Node    | [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1763053200) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/94618152832?password=3b037576-2aab-4f7e-ab24-acf9ca2c3734&invite=true) |
+
+***
+
+# 📣 Upcoming Events and Announcements 📣
+
