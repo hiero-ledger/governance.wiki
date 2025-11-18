@@ -2,6 +2,15 @@
 
 This wiki hosts every community meeting agenda, meeting minutes, action items and other resources needed to drive the conversations.
 
+# 📝 How to create a new meeting entry 📝
+
+1. Edit the sidebar. In a new tab, open this [link](https://github.com/hiero-ledger/governance/wiki/_Sidebar/_edit).
+2. If your Meeting is not listed: create a new entry for your meeting (You can copy an existing one for reference making sure you change the name of the links to match your meeting name).
+3. If you need to add a new date: Copy the last date link from your series and change the name and link reference to match the right date.
+4. Preview your changes before saving.
+5. Save your changes.
+6. Clicking on the newly created date instance will automatically create the right page.
+
 # 🗓️ Open Community Meeting Schedules 🗓️
 
 | Community Meeting    | Meeting occurrence link                                                                                           | Registration link                                                                                                                       |
