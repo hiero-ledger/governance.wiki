@@ -32,3 +32,8 @@ This wiki hosts every community meeting agenda, meeting minutes, action items an
 
 # 📣 Upcoming Events and Announcements 📣
 
+- [Maintainer Days](https://github.com/LF-Decentralized-Trust/wiki/wiki/Maintainer-Days)
+- [LFDT Members Summit](https://www.lfdecentralizedtrust.org/events/member-summit-202526?hsLang=en)
+- On December 10th, we’re co-organizing Patchwork: Syncing on AI Standards 
+  - https://luma.com/rutu7j4a
+
