@@ -19,5 +19,16 @@ Nov 25 2025
   - Outreach and promotion
   - All maintainers invited to join
   - All members invited to join LFDT Member's Summit (Jan 28-29) New Jersey
+- Create a list of all affiliated orgs to do promotion and outreach
+  - Who else to invite to these meetings and present at events?
+  - List of CFPs available for Hiero community members
+- [Fosdem event](https://fosdem.org/2026/), Hendrik to attend after NYC Member's Summit 
+  - [More info](https://decentral.community/FOSDEM2026/)
+
+**Actions**
+- Jessica to check if LFDT will be present at https://sessionize.com/wearedevelopers-world-congress-2026-europe
+
 
 **Resources**
+- LFDT Members summit: https://www.lfdecentralizedtrust.org/member-summit-10th-anniversary
+- https://sessionize.com/wearedevelopers-world-congress-2026-europe
