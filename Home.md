@@ -2,6 +2,16 @@
 
 This wiki hosts every community meeting agenda, meeting minutes, action items and other resources needed to drive the conversations.
 
+# 📣 Upcoming Events and Announcements 📣
+
+- [Maintainer Days](https://github.com/LF-Decentralized-Trust/wiki/wiki/Maintainer-Days)
+- [LFDT Members Summit](https://www.lfdecentralizedtrust.org/events/member-summit-202526?hsLang=en)
+- On December 10th, we’re co-organizing Patchwork: Syncing on AI Standards 
+  - https://luma.com/rutu7j4a
+
+
+***
+
 # 📝 How to create a new meeting entry 📝
 
 1. Edit the sidebar. In a new tab, open this [link](https://github.com/hiero-ledger/governance/wiki/_Sidebar/_edit).
@@ -27,13 +37,4 @@ This wiki hosts every community meeting agenda, meeting minutes, action items an
 | Monthly Maintainers  | [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1761750000) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/99574473075?password=deff3fc9-0e80-4877-80de-91499b5480e9&invite=true) |
 | Hiero/Hedera Identity| [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1763049600) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/99097542854?password=3ee2d9c9-32de-4758-8a23-417c751bd7ab&invite=true) |
 | Hiero Mirror Node    | [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1763053200) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/94618152832?password=3b037576-2aab-4f7e-ab24-acf9ca2c3734&invite=true) |
-
-***
-
-# 📣 Upcoming Events and Announcements 📣
-
-- [Maintainer Days](https://github.com/LF-Decentralized-Trust/wiki/wiki/Maintainer-Days)
-- [LFDT Members Summit](https://www.lfdecentralizedtrust.org/events/member-summit-202526?hsLang=en)
-- On December 10th, we’re co-organizing Patchwork: Syncing on AI Standards 
-  - https://luma.com/rutu7j4a
 
