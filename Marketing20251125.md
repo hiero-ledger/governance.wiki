@@ -24,9 +24,13 @@ Nov 25 2025
   - List of CFPs available for Hiero community members
 - [Fosdem event](https://fosdem.org/2026/), Hendrik to attend after NYC Member's Summit 
   - [More info](https://decentral.community/FOSDEM2026/)
+  - Dec 07 deadline for CFP
 
 **Actions**
 - Jessica to check if LFDT will be present at https://sessionize.com/wearedevelopers-world-congress-2026-europe
+- Jessica to check if LFDT can sponsor room in FOSDEM2026
+- Diane to check with ToIP and DSR if they will be present in FOSDEM2026
+- LFDT Webinars (People asking for them)
 
 
 **Resources**
