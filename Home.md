@@ -9,6 +9,8 @@ This wiki hosts every community meeting agenda, meeting minutes, action items an
 - On December 10th, we’re co-organizing Patchwork: Syncing on AI Standards 
   - https://luma.com/rutu7j4a
 
+## Open Call For Papers ##
+
 
 ***
 
