@@ -22,8 +22,7 @@
 ---
 
 ## SDK Community Call
-- [2025-11-17](Sdk20251117)
-- [2025-12-01](Sdk20251201)
+- [2025-12-02](Sdk20251202)
 ---
 
 ## Solo Community Call
