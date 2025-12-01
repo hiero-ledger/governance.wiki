@@ -27,7 +27,7 @@
 - [2025-11-17](Sdk20251117)
 - [2025-11-10](Sdk20251110)
 - [2025-11-03](Sdk20251103)
-- [Archived Meetings](SdkArchivedMeetings)
+- [...](SdkArchivedMeetings)
 ---
 
 ## Solo Community Call
