@@ -5,7 +5,7 @@ Dec 11 2025
 
 **Agenda**
 - Sophie: SDK Good First Issue Lessons
-- Rob: Hiero maintainer responsibilities
+- Rob: Hiero maintainer responsibilities/good first issue strategy
 
 **Minutes**
 
