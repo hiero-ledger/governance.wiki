@@ -1,5 +1,12 @@
 # 📘 Agendas and Minutes
 
+## TSC Call
+- [2026-01-06](TSCCall20260106)
+- [2026-01-13](TSCCall20260113)
+- [2026-01-20](TSCCall20260120)
+- [2026-01-27](TSCCall20260127)
+---
+
 ## Community Call
 - [2025-11-13](CommunityCall20251113)
 - [2025-11-27](CommunityCall20251127)
