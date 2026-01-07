@@ -12,6 +12,7 @@
 - [2025-11-13](CommunityCall20251113)
 - [2025-11-27](CommunityCall20251127)
 - [2025-12-11](CommunityCall20251211)
+- [2026-01-08](CommunityCall20260108)
 ---
 
 ## Identity Community Call
@@ -21,6 +22,7 @@
 
 ## Maintainers Monthly Meeting
 - [2025-11-26](Maintainers20251126)
+- [2026-01-28](Maintainers20260128)
 ---
 
 ## Marketing / Community Engagement Meeting
