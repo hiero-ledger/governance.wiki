@@ -9,12 +9,16 @@ Dec 09 2025
 - Updates needed to https://hiero.org/#roadmap
 
 **Minutes**
-
-
-
+- https://hiero.org/#roadmap should display a "Mission" for the project with LFDT rather than a technical road map.
+- Webpage comparison with [CNCF](https://www.cncf.io/)
+  - We might want to do better display on how people can join and contribute similar to how CNCF has it.
+  - Order of the content in the hiero.org page needs to change
+- Priority: Better content on how people can start participating
+- Newsletter? -> We could use the LFDT's newsletter
 
 **Actions**
-
+- Keith: create a draft in the issues/discussions on how the page could be restructured
+- Create good first issues from that discussion 
 
 **Resources**
 - [LFDT Members summit](https://www.lfdecentralizedtrust.org/member-summit-10th-anniversary)
