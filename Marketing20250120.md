@@ -15,6 +15,11 @@ Dec 09 2025
   - Order of the content in the hiero.org page needs to change
 - Priority: Better content on how people can start participating
 - Newsletter? -> We could use the LFDT's newsletter
+  - Could we have something like http://fxexperience.com/2018/09/ and share with LFDT for promotion
+
+**Problems**
+- No promotion of community meetings
+- hiero.org/blog also needs to be promoted and we need to add new content
 
 **Actions**
 - Keith: create a draft in the issues/discussions on how the page could be restructured
