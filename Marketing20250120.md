@@ -22,7 +22,7 @@ Dec 09 2025
 - hiero.org/blog also needs to be promoted and we need to add new content
 
 **Actions**
-- Keith: create a draft in the issues/discussions on how the page could be restructured
+- Keith: Add a PR for the page's restructured content (We could try using AI to help generate a solution)
 - Create good first issues from that discussion 
 
 **Resources**
