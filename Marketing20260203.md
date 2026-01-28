@@ -7,6 +7,7 @@ Feb 03 2026
 - Introductions of new attendees
 - Call for any upcoming events that need promotion or speakers
 - Updates needed to https://hiero.org/ from our last discussion
+- Review of community guidelines for social media: https://github.com/hiero-ledger/governance/pull/405
 - LFDT's marketing conversation about Hiero's social account
   - Hiero is welcomed to create their own LinkedIn account or other social media account.
   - Make sure to add "an LF Decentralized Trust project" as part of the description. For example https://x.com/HyperledgerBesu
