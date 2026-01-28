@@ -23,7 +23,7 @@
 
 ## Maintainers Monthly Meeting
 - [2025-11-26](Maintainers20251126)
-- [2026-01-28](Maintainers20260128)
+- [2026-02-04](Maintainers20260204)
 ---
 
 ## Marketing / Community Engagement Meeting
