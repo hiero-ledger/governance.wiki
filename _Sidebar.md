@@ -33,7 +33,7 @@
 - [2025-12-09](Marketing20251209)
 - [2026-01-20](Marketing20250120)
 - [2026-02-03](Marketing20260203)
-- [2026-02-10](Marketing20260210)
+- [2026-02-17](Marketing20260217)
 ---
 
 ## SDK Community Call
