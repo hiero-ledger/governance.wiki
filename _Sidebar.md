@@ -7,6 +7,7 @@
 - [2026-01-20](TSCCall20260120)
 - [2026-01-27](TSCCall20260127)
 - [2026-02-03](TSCCall20260203)
+- [2026-02-10](TSCCall20260210)
 ---
 
 ## Community Call
@@ -24,6 +25,7 @@
 ## Maintainers Monthly Meeting
 - [2025-11-26](Maintainers20251126)
 - [2026-02-04](Maintainers20260204)
+- [2026-02-25](Maintainers20260225)
 ---
 
 ## Marketing / Community Engagement Meeting
