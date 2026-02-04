@@ -7,6 +7,7 @@ Feb 17 2026
 - Introductions of new attendees
 - Call for any upcoming events that need promotion or speakers
 - Updates needed to https://hiero.org/ from our last discussion
+- Help needed on building banners for the blog posts
 
 **Minutes**
 
