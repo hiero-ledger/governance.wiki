@@ -6,4 +6,4 @@
 
 -
 
-**Minutes/Resurces**
+**Minutes/Resources**
