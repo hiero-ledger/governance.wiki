@@ -16,7 +16,7 @@
 
 **Actions**
 
-- We need to define the role of a "Hiero Community Manager" and check if we can get funding for such a role
+- We need to define the role of a "Hiero Community Manager" (working title) and check if we can get funding for such a role
 
 **Minutes/Resources**
 
@@ -38,4 +38,13 @@
 - Discord or even having a call would be a really good way to stay in contact with those people.
 - Staying in touch (chat from time to time) is a real help to get the community together
 - We could create a channel for "just chatting" between the newcomers and "Junior Committer" but that must be controlled for CoC
-- 
+- We reached a point in Hiero on that we need more full-time people for community outreach and so on
+- Suggestions from Angelina regarding the work of a community manager:
+  - Engage with community members to offer support getting started with an Hiero project
+  - Host a gathering for the community to attend and ask questions
+  - Oversee community engagement
+  - Define developer pathways
+  - Provide guidelines and training for newcomers to get started quickly 
+  - Monitor newcomer discord channels
+  - Provide analytics and insights into community engagement and progression
+- We need to find a better name for the role than "Hiero Community Manager"
