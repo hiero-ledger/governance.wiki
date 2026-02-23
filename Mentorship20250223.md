@@ -18,6 +18,12 @@ Next Steps from Feb 16 meeting:
 - Angelina: Keep an eye out for responses to Priyanshu's post in the chat and ping Priyanshu if anyone responds directly.
 - Angelina: Pin Priyanshu's message about the LFT project mentor application deadline in the chat.
 
+Actions from Feb 23
+- Jessica: TSC call - Bring up the discussion about the topics to be considered for the mentorship program. We need TSC opinion.
+- Jessica: Question about TSC responsibilities (from the technical charter). Bring them up to the LFDT CA team.
+- Jessica: Reach out to the Heka team maintainers to see if they are interested in running topic #3
+
+
 
 **Minutes/Resources**
 
