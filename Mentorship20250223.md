@@ -12,6 +12,10 @@
   - Web3J Project -> Java library to work with Eth network 
     - Need to contact Web3J community
 
+Later added by Hendrik (He missed the meeting):
+- Smart contract event and log support for Hiero-Enterprise-Java (could be a good base for SDK v3 work)
+
+
 **Actions**
 Next Steps from Feb 16 meeting:
 - Priyanshu: Post the LFT project mentor application deadline (March 25) and relevant dates in the chat for team awareness.
