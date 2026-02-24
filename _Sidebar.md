@@ -69,6 +69,7 @@
 ## Hiero Community Management
 - [2026-02-10](CommunityManagement20250210)
 - [2025-02-17](CommunityManagement20250217)
+- [2025-02-24](CommunityManagement20250224)
 ---
 
 ## Hiero Mentorship
