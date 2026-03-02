@@ -1,15 +1,15 @@
 **Agenda**
 
 - Mentorship program ideas:
-  - Working on SDK Version 3
+  - Hendrik: Working on SDK Version 3
     - How new HIPs get implemented into the SDKs
     - Should we split this into : Workflow / API related?
-  - At the LFDT level -> GFI Management/Support
+  - Sophie: At the LFDT level -> GFI Management/Support
     - Conflicts with current work that Rob is doing
     - Create a GH app for managing this (Interface to all the workflows)
-  - Heka Identity Platform -> Digital Identity proof in any Hiero based network
+  - Jessica: Heka Identity Platform -> Digital Identity proof in any Hiero based network
     - Reach out to Alex and Renata to see if they wanna participate
   - Web3J Project -> Java library to work with Eth network 
     - Need to contact Web3J community
-  - Smart contract event and log support for Hiero-Enterprise-Java (could be a good base for SDK v3 work)
+  - Hendrik: Smart contract event and log support for Hiero-Enterprise-Java (could be a good base for SDK v3 work)
     - See https://github.com/hiero-ledger/hiero/pull/117
