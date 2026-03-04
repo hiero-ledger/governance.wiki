@@ -9,7 +9,7 @@
     - Create a GH app for managing this (Interface to all the workflows)
   - Jessica: Heka Identity Platform -> Digital Identity proof in any Hiero based network
     - Reach out to Alex and Renata to see if they wanna participate
-  - Web3J Project -> Java library to work with Eth network 
+  - Jessica: Web3J Project -> Java library to work with Eth network 
     - Need to contact Web3J community
   - Hendrik: Smart contract event and log support for Hiero-Enterprise-Java (could be a good base for SDK v3 work)
     - See https://github.com/hiero-ledger/hiero/pull/117
