@@ -13,3 +13,7 @@
     - Need to contact Web3J community
   - Hendrik: Smart contract event and log support for Hiero-Enterprise-Java (could be a good base for SDK v3 work)
     - See https://github.com/hiero-ledger/hiero/pull/117
+
+** References **
+
+- [Mentorship panel recording](https://www.youtube.com/watch?v=gWiO5gcssX0&list=PL0MZ85B_96CEmmy0C6NF52ZCMNcY1Wryf&index=1)
