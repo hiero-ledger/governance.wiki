@@ -41,6 +41,7 @@
 - [2026-02-04](Maintainers20260204)
 - [2026-02-25](Maintainers20260225)
 - [2026-03-25](Maintainers20260325)
+- [2026-05-26](Maintainers20260526)
 ---
 
 ## Marketing / Community Engagement Meeting
