@@ -6,4 +6,5 @@ Events
 
 Updates
 
-- Metrics and Community Engagement
+- Metrics and Community Engagement. Update on latest contributor engagement statistics. 
+- Automation Roadmap -> Angie
