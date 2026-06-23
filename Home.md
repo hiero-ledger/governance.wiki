@@ -4,11 +4,10 @@ This wiki hosts every community meeting agenda, meeting minutes, action items an
 
 # 📣 Upcoming Events and Announcements 📣
 
-- Hiero Community Day Is Just Around The Corner!
+**# Hiero Community Day Is Just Around The Corner!**
 
-  Hiero Community day is scheduled for July 7 in Berlin, Germany. 
-  
-  [Register HERE](https://luma.com/Hiero-day-berlin)
+Hiero Community day is scheduled for July 7 in Berlin, Germany. 
+[Register HERE](https://luma.com/Hiero-day-berlin)
 
 ## Open Call For Papers ##
 
