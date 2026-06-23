@@ -8,6 +8,7 @@ This wiki hosts every community meeting agenda, meeting minutes, action items an
 
 Hiero Community day is scheduled for July 7 in Berlin, Germany. 
 [Register HERE](https://luma.com/Hiero-day-berlin)
+
 [Learn More](https://hiero.org/blog/hiero-community-day-2026)
 
 ## Open Call For Papers ##
