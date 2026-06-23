@@ -4,8 +4,11 @@ This wiki hosts every community meeting agenda, meeting minutes, action items an
 
 # 📣 Upcoming Events and Announcements 📣
 
-- Register to [Hendrik's virtual workshop](https://www.meetup.com/lfdt-seattle-chapter/events/313873105/?eventOrigin=home_next_event_you_are_attending) in May.
-- [HederaCon](https://hederacon.hedera.com/)
+- Hiero Community Day Is Just Around The Corner!
+
+  Hiero Community day is scheduled for July 7 in Berlin, Germany. 
+  
+  [Register HERE](https://luma.com/Hiero-day-berlin)
 
 ## Open Call For Papers ##
 
