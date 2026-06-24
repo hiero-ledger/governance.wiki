@@ -36,11 +36,6 @@
 - [2026-01-08](CommunityCall20260108)
 ---
 
-## Identity Community Call
-- [2025-11-13](Identity20251113)
-- [2025-12-11](Identity20251211)
----
-
 ## Maintainers Monthly Meeting
 - [2025-11-26](Maintainers20251126)
 - [2026-02-04](Maintainers20260204)
@@ -72,6 +67,18 @@
 - [...](SdkArchivedMeetings)
 ---
 
+
+# 📘 ARCHIVED
+
+## Hiero Mentorship
+- [2026-02-09](Mentorship20250209)
+- [2025-02-16](Mentorship20250216)
+- [2025-02-23](Mentorship20250223)
+- [2025-03-02](Mentorship20250302)
+- [2025-03-09](Mentorship20250309)
+- [2025-03-16](Mentorship20250316)
+---
+
 ## Solo Community Call
 - [2025-11-18](Solo20251118)
 - [2025-12-02](Solo20251202)
@@ -93,11 +100,7 @@
 - [2025-02-24](CommunityManagement20250224)
 ---
 
-## Hiero Mentorship
-- [2026-02-09](Mentorship20250209)
-- [2025-02-16](Mentorship20250216)
-- [2025-02-23](Mentorship20250223)
-- [2025-03-02](Mentorship20250302)
-- [2025-03-09](Mentorship20250309)
-- [2025-03-16](Mentorship20250316)
+## Identity Community Call
+- [2025-11-13](Identity20251113)
+- [2025-12-11](Identity20251211)
 ---
