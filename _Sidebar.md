@@ -41,6 +41,7 @@
 - [2025-11-27](CommunityCall20251127)
 - [2025-12-11](CommunityCall20251211)
 - [2026-01-08](CommunityCall20260108)
+- [2026-08-20](CommunityCall20260820)
 ---
 
 ## Maintainers Monthly Meeting
