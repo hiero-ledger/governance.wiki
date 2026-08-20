@@ -4,12 +4,11 @@ This wiki hosts every community meeting agenda, meeting minutes, action items an
 
 # 📣 Upcoming Events and Announcements 📣
 
-**# Hiero Community Day Is Just Around The Corner!**
+**# Hiero TSC nominations will start Aug 25!**
 
-Hiero Community day is scheduled for July 7 in Berlin, Germany. 
-[Register HERE](https://luma.com/Hiero-day-berlin)
+Read more [here](https://github.com/hiero-ledger/governance/tree/main/elections/nominees/sep-2026-election)
 
-[Learn More](https://hiero.org/blog/hiero-community-day-2026)
+
 
 ## Open Call For Papers ##
 
@@ -32,7 +31,6 @@ Hiero Community day is scheduled for July 7 in Berlin, Germany.
 | Community Call        | [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1758207600) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/97122675754?password=7eaa865a-2f17-4a7c-97b0-aff51933991c&invite=true) |
 | Community Management  | [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1776173400) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/98394707679?password=47f9cfb9-3704-4396-b5b3-6cfe76e510d2&invite=true) |
 | Automation Migration  | [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1776348000) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/99434549287?password=6e659f58-1b9e-4205-ac7d-7f352f3bd340&invite=true) |
-| Hiero Marketing       | [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1761663600) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/91725705912?password=57115f71-9576-46dc-90f7-98be38aade2d&invite=true) |
 | Hiero Mirror Node     | [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1763053200) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/94618152832?password=3b037576-2aab-4f7e-ab24-acf9ca2c3734&invite=true) |
 | Hiero/Hedera Identity | [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1763049600) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/99097542854?password=3ee2d9c9-32de-4758-8a23-417c751bd7ab&invite=true) |
 | Monthly Maintainers   | [LFX Calendar link](https://zoom-lfx.platform.linuxfoundation.org/meetings/hiero?view=week&occurrence=1761750000) | [Register](https://zoom-lfx.platform.linuxfoundation.org/meeting/99574473075?password=deff3fc9-0e80-4877-80de-91499b5480e9&invite=true) |
