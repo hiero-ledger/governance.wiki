@@ -7,7 +7,7 @@
 | # | Topic | Owner | Time |
 |---|-------|-------|------|
 | 1 | TSC candidate nominations — Sep 2026 election | Jessica | 10 min |
-| 2 | Inactive committers and maintainers clean up | Jessica/Sophie | 10 min |
+| 2 | Inactive committers and maintainers clean up | Jessica/Sophie/Hendrik | 15 min |
 | 3 | Hiero Hackers: a lower-friction sandbox for ideas and repos | Jessica | 5 min |
 | 4 | Improving our OpenSSF Scorecard | [name] | 10 min |
 | 5 | Improving our OpenSSF Best Practices badges | [name] | 10 min |
@@ -32,6 +32,8 @@ Read more in our [blog post](https://hiero.org/blog/tsc-elections-september-2026
 Maintainers: please vote on your respective [PRs to cleanup inactive committers and maintainers](https://github.com/hiero-ledger/governance/pulls?q=is%3Apr+is%3Aopen+inactive).
 
 For any changes or objections, please use the PR's comments section. 
+
+Update on responsibilities for committers and maintainers. Please review [this PR.](https://github.com/hiero-ledger/governance/pull/686)
 
 ---
 
