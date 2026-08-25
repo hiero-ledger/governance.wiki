@@ -11,7 +11,7 @@
 | 3 | Hiero Hackers: a lower-friction sandbox for ideas and repos | Jessica | 5 min |
 | 4 | Improving our OpenSSF Scorecard | [name] | 10 min |
 | 5 | Improving our OpenSSF Best Practices badges | [name] | 10 min |
-| 6 | Committer ladder: growing junior committers, committers, maintainers | [name] | 10 min |
+| 6 | Committer ladder: growing junior committers, committers, maintainers | Sophie | 10 min |
 
 ---
 
