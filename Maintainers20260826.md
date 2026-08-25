@@ -4,7 +4,7 @@
 |---|-------|-------|------|
 | 1 | TSC candidate nominations — Sep 2026 election | Jessica | 10 min |
 | 2 | Committer ladder: growing junior committers, committers, maintainers | [name] | 10 min |
-| 3 | Hiero Hackers: a lower-friction sandbox for ideas and repos | [name] | 5 min |
+| 3 | Hiero Hackers: a lower-friction sandbox for ideas and repos | Jessica | 5 min |
 | 4 | Improving our OpenSSF Scorecard | [name] | 10 min |
 | 5 | Improving our OpenSSF Best Practices badges | [name] | 10 min |
 
