@@ -2,7 +2,7 @@
 
 | # | Topic | Owner | Time |
 |---|-------|-------|------|
-| 1 | TSC candidate nominations — Sep 2026 election | [name] | 10 min |
+| 1 | TSC candidate nominations — Sep 2026 election | Jessica | 10 min |
 | 2 | Committer ladder: growing junior committers, committers, maintainers | [name] | 10 min |
 | 3 | Hiero Hackers: a lower-friction sandbox for ideas and repos | [name] | 10 min |
 | 4 | Improving our OpenSSF Scorecard | [name] | 10 min |
@@ -14,11 +14,11 @@
 
 The **Sep 2026 election** nomination window is **August 25 – September 8, 2026**, for **2 Maintainer seats** and **1 TSC-voted seat**.
 
+Read more in our [blog post](https://hiero.org/blog/tsc-elections-september-2026)
+
 - Nominations are submitted as a PR to the [governance repo](https://github.com/hiero-ledger/governance):
   - Directory: [`elections/nominees/sep-2026-election`](https://github.com/hiero-ledger/governance/tree/main/elections/nominees/sep-2026-election)
-  - Add one file named `[Candidate-Name].md` (spaces replaced with dashes), based on the directory's `sample-nomination.md` template.
-  - **The nominee must approve their own nomination** — after review, they comment `I approve this nomination.` on the PR before it can merge.
-- For a worked example of the finished format, see the [Sep 2025 election nominees](https://github.com/hiero-ledger/governance/tree/main/elections/nominees/sep-2025-election) (e.g. `Alexander-Shenshin.md`, `Georgi-Lazarov.md`, `May-Chan.md`).
+  - For a worked example of the finished format, see the [Sep 2025 election nominees](https://github.com/hiero-ledger/governance/tree/main/elections/nominees/sep-2025-election) (e.g. `Alexander-Shenshin.md`, `Georgi-Lazarov.md`, `May-Chan.md`).
 
 ---
 
