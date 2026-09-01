@@ -56,6 +56,8 @@
 - [2026-08-26](Maintainers20260826)
 ---
 
+# 📘 ARCHIVED
+
 ## Marketing / Community Engagement Meeting
 - [2025-11-11](Marketing20251111)
 - [2025-11-25](Marketing20251125)
@@ -77,9 +79,6 @@
 - [2026-03-16](Sdk20260316)
 - [...](SdkArchivedMeetings)
 ---
-
-
-# 📘 ARCHIVED
 
 ## Hiero Mentorship
 - [2026-02-09](Mentorship20250209)
