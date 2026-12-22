@@ -1,6 +1,20 @@
 # 📘 Agendas and Minutes
 
-## TSC Call
+## TSC Call - 2027
+- [2027-01-05](TSCCall20270105)
+---
+
+## Community Call
+- [2027-01-07](CommunityCall20270107)
+---
+
+## Maintainers Monthly Meeting
+- [2027-01-27](Maintainers20270127)
+---
+
+# 📘 ARCHIVED 2024-2026
+
+## TSC Call - 2024-2026
 - [2024-2025](TSCCall20242025)
 - [2026-01-06](TSCCall20260106)
 - [2026-01-13](TSCCall20260113)
@@ -51,7 +65,6 @@
 - [2026-12-01](TSCCall20261201)
 - [2026-12-08](TSCCall20261208)
 - [2026-12-15](TSCCall20261215)
-
 ---
 
 ## Community Call
@@ -71,8 +84,6 @@
 - [2026-06-23](Maintainers20260623)
 - [2026-08-26](Maintainers20260826)
 ---
-
-# 📘 ARCHIVED
 
 ## Marketing / Community Engagement Meeting
 - [2025-11-11](Marketing20251111)
